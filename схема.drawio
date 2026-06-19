@@ -1,9 +1,23 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Страница-1" id="2dMo4OvSOeB61Cl411kA">
-    <mxGraphModel dx="736" dy="1528" grid="1" gridSize="6" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="1210" dy="1810" grid="1" gridSize="6" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="Ulc0CBFKfDGRNsi0nNXm-35" edge="1" parent="1" source="Ulc0CBFKfDGRNsi0nNXm-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="wBgTBVkb-M7yrrb0amoc-69">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1902" y="585" />
+              <mxPoint x="1902" y="276" />
+              <mxPoint x="1117" y="276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ulc0CBFKfDGRNsi0nNXm-36" connectable="0" parent="Ulc0CBFKfDGRNsi0nNXm-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="WriteData" vertex="1">
+          <mxGeometry relative="1" x="0.4853" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="xg8V8QHdrPDafX9iXjKn-11" edge="1" parent="1" source="fIh__8VuGrdJ8HIoOiO--89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="fIh__8VuGrdJ8HIoOiO--33">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -651,20 +665,6 @@
               <mxPoint x="1758" y="639" />
               <mxPoint x="1758" y="562" />
             </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Ulc0CBFKfDGRNsi0nNXm-35" edge="1" parent="1" source="Ulc0CBFKfDGRNsi0nNXm-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="fIh__8VuGrdJ8HIoOiO--1">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1902" y="585" />
-              <mxPoint x="1902" y="774" />
-              <mxPoint x="1067" y="774" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="Ulc0CBFKfDGRNsi0nNXm-36" connectable="0" parent="Ulc0CBFKfDGRNsi0nNXm-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="WriteData" vertex="1">
-          <mxGeometry relative="1" x="0.4853" y="2" as="geometry">
-            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Ulc0CBFKfDGRNsi0nNXm-39" edge="1" parent="1" source="WPGxqNrXlFnnMPcEEw_Z-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;jumpStyle=arc;" target="st_gfs6Zq5e9SrbiCDiI-7">
